@@ -1,7 +1,5 @@
 settings:
   backup: false
-variables:
-  username: nimit
 
 packages:
   nvim-base:
@@ -9,9 +7,6 @@ packages:
     files:
       - source: "nvim/base/"
         target: "~/.config/nvim"
-    hooks:
-      pre_deploy:
-        - printf "package_name={{package_name}}\ndotfiles_dir={{dotfiles_dir}}\ntarget_dir={{target_dir}}\nusername={{username}}\n" > /tmp/dotman_vars.txt
     doctor:
       executables:
         - name: nvim
@@ -42,11 +37,6 @@ packages:
       executables:
         - name: cliamp
           severity: error
-  voxtype:
-    description: "Voice to text"
-    files:
-      - source: "voxtype"
-        target: "~/.config/voxtype/"
   skills:
     description: "Openclaw configs"
     files:

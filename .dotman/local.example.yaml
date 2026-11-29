@@ -1,0 +1,9 @@
+packages:
+  - nvim-base
+  - nvim-home
+  - zsh
+  - skills
+  - cliamp
+  - kitty
+  - claude
+  - tuicr

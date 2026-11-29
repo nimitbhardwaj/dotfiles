@@ -1,3 +1,7 @@
 .ralph-tui/
 .dotman/local.yaml
-.dotman/history.yaml
+.dotman/history.yaml*
+.DS_Store
+.dotman/local.yaml
+.dotman/history.yaml*
+.dotman/backups/
