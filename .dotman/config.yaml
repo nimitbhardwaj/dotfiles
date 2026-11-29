@@ -101,6 +101,8 @@ packages:
         target: "~/.claude/skills/gh-cli"
       - source: "skills/skills/tuicr"
         target: "~/.claude/skills/tuicr"
+      - source: "skills/skills/dotman"
+        target: "~/.claude/skills/dotman"
     doctor:
       executables:
         - name: claude
