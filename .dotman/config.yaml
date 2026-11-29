@@ -108,9 +108,6 @@ packages:
     files:
       - source: "tuicr/"
         target: "~/.config/tuicr"
-    hooks:
-      pre_deploy:
-        - command -v tuicr >/dev/null || brew install tuicr
     doctor:
       executables:
         - name: tuicr
