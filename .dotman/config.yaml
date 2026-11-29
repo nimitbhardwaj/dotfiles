@@ -99,6 +99,8 @@ packages:
         target: "~/.claude/skills/find-skills"
       - source: "skills/skills/gh-cli"
         target: "~/.claude/skills/gh-cli"
+      - source: "skills/skills/tuicr"
+        target: "~/.claude/skills/tuicr"
     doctor:
       executables:
         - name: claude

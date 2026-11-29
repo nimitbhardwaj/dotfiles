@@ -63,6 +63,16 @@
       "skillFolderHash": "802a05ec695e38735408c6c95341525bae77103d",
       "installedAt": "2026-07-24T18:45:02.878Z",
       "updatedAt": "2026-07-24T18:45:02.878Z"
+    },
+    "tuicr": {
+      "source": "agavra/tuicr",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/agavra/tuicr.git",
+      "commit": "2384ef3949827016ff70eb6e150761d9b3a3dd61",
+      "skillPath": "skills/tuicr/SKILL.md",
+      "skillFolderHash": "db52cd63cc78848184fa5ed2adb19d3be6a34d0e",
+      "installedAt": "2026-11-29T07:52:03.997Z",
+      "updatedAt": "2026-11-29T07:52:03.997Z"
     }
   },
   "dismissed": {
@@ -70,16 +80,17 @@
   },
   "lastSelectedAgents": [
     "amp",
-    "antigravity",
-    "antigravity-cli",
     "cline",
     "codex",
     "cursor",
-    "deepagents",
+    "droid",
+    "fx",
     "gemini-cli",
     "github-copilot",
+    "kilo",
     "kimi-code-cli",
     "opencode",
+    "pi",
     "warp",
     "zed"
   ]
