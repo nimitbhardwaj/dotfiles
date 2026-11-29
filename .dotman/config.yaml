@@ -103,3 +103,15 @@ packages:
       executables:
         - name: claude
           severity: error
+  tuicr:
+    description: "tuicr code review TUI config"
+    files:
+      - source: "tuicr/"
+        target: "~/.config/tuicr"
+    hooks:
+      pre_deploy:
+        - command -v tuicr >/dev/null || brew install tuicr
+    doctor:
+      executables:
+        - name: tuicr
+          severity: error

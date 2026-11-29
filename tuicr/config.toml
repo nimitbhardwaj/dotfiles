@@ -1,0 +1,25 @@
+theme = "tokyo-night-storm-visual" # themes/ copy of bundled tokyo-night-storm with visible selection
+single_file_view = true       # one file at a time; ;f toggles
+diff_view = "side-by-side"    # old left, new right; :diff toggles
+
+wrap = true                   # match nvim's wrap; :set wrap! toggles
+scroll_offset = 5             # like vim scrolloff
+
+diff_watch_interval_ms = 2000 # auto-refresh uncommitted diff while the agent edits
+show_pr_checks = true         # CI status in PR reviews
+ignore_whitespace = "auto"    # per extension; keeps whitespace significant in Python
+
+# Tab cycles these in comment mode; the first one is the default.
+# "none" = untyped (tuicr's built-in id), listed first so new comments start untyped.
+# Never use "claude" on colleague PRs: types are posted to GitHub as [TAG] prefixes.
+comment_types = [
+  { id = "none" },
+  { id = "claude",     color = "magenta", definition = "Claude owns this: decide the approach, implement it fully, run the relevant tests, and don't ask back unless truly blocked" },
+  { id = "issue",      color = "red",    definition = "a bug or problem that must be fixed" },
+  { id = "suggestion", color = "yellow", definition = "a better approach; fix if you agree" },
+  { id = "question",   color = "blue",   definition = "explain this; change only if the answer shows a problem" },
+  { id = "nit",        color = "gray",   definition = "minor style point, optional" },
+]
+
+[export]
+code_context = true           # include the commented code in y / :clip exports
