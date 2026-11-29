@@ -47,6 +47,8 @@ packages:
     files:
       - source: "kitty/"
         target: "~/.config/kitty"
+        absorb_ignore:
+          - "os_override.conf"
   zsh:
     description: "Zsh Config for the system"
     files:
