@@ -76,8 +76,6 @@ packages:
         # --- Dev tooling ---
         - name: cargo
           severity: warning
-        - name: pipx
-          severity: warning
         - name: bun
           severity: warning
         - name: uv

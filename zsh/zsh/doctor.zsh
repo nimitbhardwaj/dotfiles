@@ -137,9 +137,9 @@ zsh_doctor() {
   fi
 
   if [[ -d "$HOME/.local/bin" ]]; then
-    print "✓ ~/.local/bin (pipx)"
+    print "✓ ~/.local/bin"
   else
-    print "⚠ ~/.local/bin missing (pipx tools may not be in PATH)"
+    print "⚠ ~/.local/bin missing (user tools may not be in PATH)"
     ((warnings++))
   fi
 

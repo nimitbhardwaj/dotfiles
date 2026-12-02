@@ -39,7 +39,7 @@ export DOTMAN_CONFIG_DIR="$HOME/.dotfiles"
 # opencode
 export PATH="$HOME/.opencode/bin:$PATH"
 
-# Pipx
+# User binaries (uv, claude)
 [[ -d "$HOME/.local/bin" ]] && export PATH="$PATH:$HOME/.local/bin"
 
 # ---------- Language / Tooling ----------
