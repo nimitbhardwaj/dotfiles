@@ -15,8 +15,6 @@ packages:
           severity: warning
         - name: lazydocker
           severity: warning
-        - name: lazysql
-          severity: warning
   nvim-home:
     description: "Neovim configuration home use"
     depends: ["nvim-base"]
