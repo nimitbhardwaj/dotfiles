@@ -121,32 +121,8 @@ zsh_doctor() {
     ((warnings++))
   fi
 
-  if command -v bd >/dev/null 2>&1; then
-    print "✓ bd (Beads task tracker)"
-  else
-    print "⚠ bd not found (Beads task tracker for LLMs)"
-    print "  → Beads helps AI agents track tasks, issues, and context"
-    print "  → Install: curl -fsSL https://raw.githubusercontent.com/steveyegge/beads/main/scripts/install.sh | bash"
-    ((warnings++))
-  fi
-
   # =========================================================
-  # SECTION 6: DEVELOPMENT TOOLS
-  # =========================================================
-  print ""
-  print "🔧 DEVELOPMENT TOOLS"
-  print "───────────────────────────────────────────────"
-
-  if command -v ralph-tui >/dev/null 2>&1; then
-    print "✓ Ralph TUI"
-  else
-    print "⚠ Ralph TUI not found"
-    print "  → Install with: bun install -g ralph-tui"
-    ((warnings++))
-  fi
-
-  # =========================================================
-  # SECTION 7: ZSH INFRASTRUCTURE
+  # SECTION 6: ZSH INFRASTRUCTURE
   # =========================================================
   print ""
   print "🏗 ZSH INFRASTRUCTURE"
@@ -175,7 +151,7 @@ zsh_doctor() {
   fi
 
   # =========================================================
-  # SECTION 8: PLUGINS
+  # SECTION 7: PLUGINS
   # =========================================================
   print ""
   print "🔌 PLUGINS (Zinit)"
@@ -202,7 +178,7 @@ zsh_doctor() {
   done
 
   # =========================================================
-  # SECTION 9: TERMINAL & FONTS
+  # SECTION 8: TERMINAL & FONTS
   # =========================================================
   print ""
   print "🎨 TERMINAL & FONTS"

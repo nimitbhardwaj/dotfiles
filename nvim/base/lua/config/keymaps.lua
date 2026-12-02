@@ -3,13 +3,11 @@
 -- Add any additional keymaps here
 local posting = require("tools.posting")
 local terminal = require("tools.terminal")
-local ralph = require("tools.ralph")
 local lazydocker = require("tools.lazydocker")
 local tuicr = require("tools.tuicr")
 
 vim.keymap.set("n", "<leader>tp", posting.toggle, { desc = "Posting TUI" })
 vim.keymap.set("n", "<leader>td", lazydocker.toggle, { desc = "Lazydocker TUI" })
-vim.keymap.set("n", "<leader>tr", ralph.toggle, { desc = "Ralph TUI" })
 vim.keymap.set("n", "<leader>tc", tuicr.toggle, { desc = "tuicr code review TUI" })
 vim.keymap.set({ "n", "t" }, "<C-/>", function()
   terminal.toggle_with_count(vim.v.count)
