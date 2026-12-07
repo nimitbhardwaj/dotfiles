@@ -33,6 +33,9 @@ fi
 # Dotfiles location
 export DOTMAN_CONFIG_DIR="$HOME/.dotfiles"
 
+# Claude Code: keep transcripts even when launched from a child-session shell
+export CLAUDE_CODE_FORCE_SESSION_PERSISTENCE=1
+
 # ---------- PATH ----------
 # Rust: ~/.cargo/env is sourced from ~/.zshenv
 
