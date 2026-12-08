@@ -40,6 +40,10 @@
     }
   },
   "tui": "fullscreen",
+  "voice": {
+    "enabled": false,
+    "mode": "hold"
+  },
   "theme": "auto",
   "switchModelsOnFlag": true,
   "skipAutoPermissionPrompt": true,
@@ -71,5 +75,6 @@
       "**Org-specific CLIs**: None configured",
       "no routine '<user>/ prefix' qualifiers found"
     ]
-  }
+  },
+  "voiceEnabled": false
 }
