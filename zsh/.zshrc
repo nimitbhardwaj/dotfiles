@@ -37,7 +37,8 @@ export DOTMAN_CONFIG_DIR="$HOME/.dotfiles"
 export CLAUDE_CODE_FORCE_SESSION_PERSISTENCE=1
 
 # ---------- PATH ----------
-# Rust: ~/.cargo/env is sourced from ~/.zshenv
+# Rust
+[[ -f "$HOME/.cargo/env" ]] && source "$HOME/.cargo/env"
 
 # opencode
 export PATH="$HOME/.opencode/bin:$PATH"
