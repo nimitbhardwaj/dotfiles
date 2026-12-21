@@ -9,7 +9,8 @@
     "i-have-adhd@i-have-adhd": true,
     "ponytail@ponytail": true,
     "typesafe@typesafe-ai": true,
-    "rust-analyzer-lsp@claude-plugins-official": true
+    "rust-analyzer-lsp@claude-plugins-official": true,
+    "swift-lsp@claude-plugins-official": true
   },
   "extraKnownMarketplaces": {
     "i-have-adhd": {
