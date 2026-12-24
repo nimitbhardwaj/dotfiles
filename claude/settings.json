@@ -74,5 +74,6 @@
       "no routine '<user>/ prefix' qualifiers found"
     ]
   },
-  "voiceEnabled": false
+  "voiceEnabled": false,
+  "skipDangerousModePermissionPrompt": true
 }
